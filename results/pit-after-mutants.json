@@ -1,0 +1,233 @@
+{
+  "source_report": "target\\pit-reports\\mn.edu.must.sqat\\TicketPricing.java.html",
+  "generated": 32,
+  "counts": {
+    "KILLED": 32
+  },
+  "mutations": [
+    {
+      "line": 33,
+      "location": "basePrice",
+      "status": "KILLED",
+      "description": "removed conditional - replaced comparison check with false → KILLED",
+      "killed_by": "mn.edu.must.sqat.TicketPricingSpecTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingSpecTest]/[test-template:basePriceRejectsInvalidAge(int)]/[test-template-invocation:#3]"
+    },
+    {
+      "line": 33,
+      "location": "basePrice",
+      "status": "KILLED",
+      "description": "removed conditional - replaced comparison check with true → KILLED",
+      "killed_by": "mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:negativeAgeThrows()]"
+    },
+    {
+      "line": 33,
+      "location": "basePrice",
+      "status": "KILLED",
+      "description": "changed conditional boundary → KILLED",
+      "killed_by": "mn.edu.must.sqat.TicketPricingSpecTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingSpecTest]/[test-template:basePriceAtBoundaries(int, int)]/[test-template-invocation:#1]"
+    },
+    {
+      "line": 33,
+      "location": "basePrice",
+      "status": "KILLED",
+      "description": "removed conditional - replaced comparison check with false → KILLED",
+      "killed_by": "mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:seniorPrice()]"
+    },
+    {
+      "line": 33,
+      "location": "basePrice",
+      "status": "KILLED",
+      "description": "changed conditional boundary → KILLED",
+      "killed_by": "mn.edu.must.sqat.TicketPricingSpecTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingSpecTest]/[test-template:basePriceAtBoundaries(int, int)]/[test-template-invocation:#16]"
+    },
+    {
+      "line": 33,
+      "location": "basePrice",
+      "status": "KILLED",
+      "description": "removed conditional - replaced comparison check with true → KILLED",
+      "killed_by": "mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:seniorPrice()]"
+    },
+    {
+      "line": 36,
+      "location": "basePrice",
+      "status": "KILLED",
+      "description": "removed conditional - replaced comparison check with false → KILLED",
+      "killed_by": "mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:toddlerFree()]"
+    },
+    {
+      "line": 36,
+      "location": "basePrice",
+      "status": "KILLED",
+      "description": "removed conditional - replaced comparison check with true → KILLED",
+      "killed_by": "mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:seniorPrice()]"
+    },
+    {
+      "line": 36,
+      "location": "basePrice",
+      "status": "KILLED",
+      "description": "changed conditional boundary → KILLED",
+      "killed_by": "mn.edu.must.sqat.TicketPricingSpecTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingSpecTest]/[test-template:basePriceAtBoundaries(int, int)]/[test-template-invocation:#4]"
+    },
+    {
+      "line": 39,
+      "location": "basePrice",
+      "status": "KILLED",
+      "description": "changed conditional boundary → KILLED",
+      "killed_by": "mn.edu.must.sqat.TicketPricingSpecTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingSpecTest]/[test-template:basePriceAtBoundaries(int, int)]/[test-template-invocation:#8]"
+    },
+    {
+      "line": 39,
+      "location": "basePrice",
+      "status": "KILLED",
+      "description": "removed conditional - replaced comparison check with false → KILLED",
+      "killed_by": "mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:childPrice()]"
+    },
+    {
+      "line": 39,
+      "location": "basePrice",
+      "status": "KILLED",
+      "description": "removed conditional - replaced comparison check with true → KILLED",
+      "killed_by": "mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:seniorPrice()]"
+    },
+    {
+      "line": 40,
+      "location": "basePrice",
+      "status": "KILLED",
+      "description": "replaced int return with 0 for mn/edu/must/sqat/TicketPricing::basePrice → KILLED",
+      "killed_by": "mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:childPrice()]"
+    },
+    {
+      "line": 42,
+      "location": "basePrice",
+      "status": "KILLED",
+      "description": "changed conditional boundary → KILLED",
+      "killed_by": "mn.edu.must.sqat.TicketPricingSpecTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingSpecTest]/[test-template:basePriceAtBoundaries(int, int)]/[test-template-invocation:#13]"
+    },
+    {
+      "line": 42,
+      "location": "basePrice",
+      "status": "KILLED",
+      "description": "removed conditional - replaced comparison check with true → KILLED",
+      "killed_by": "mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:adultPrice()]"
+    },
+    {
+      "line": 42,
+      "location": "basePrice",
+      "status": "KILLED",
+      "description": "removed conditional - replaced comparison check with false → KILLED",
+      "killed_by": "mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:seniorPrice()]"
+    },
+    {
+      "line": 43,
+      "location": "basePrice",
+      "status": "KILLED",
+      "description": "replaced int return with 0 for mn/edu/must/sqat/TicketPricing::basePrice → KILLED",
+      "killed_by": "mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:seniorPrice()]"
+    },
+    {
+      "line": 45,
+      "location": "basePrice",
+      "status": "KILLED",
+      "description": "replaced int return with 0 for mn/edu/must/sqat/TicketPricing::basePrice → KILLED",
+      "killed_by": "mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:adultPrice()]"
+    },
+    {
+      "line": 50,
+      "location": "finalPrice",
+      "status": "KILLED",
+      "description": "changed conditional boundary → KILLED",
+      "killed_by": "mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:weekendCostsMore()]"
+    },
+    {
+      "line": 50,
+      "location": "finalPrice",
+      "status": "KILLED",
+      "description": "removed conditional - replaced comparison check with true → KILLED",
+      "killed_by": "mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:weekendCostsMore()]"
+    },
+    {
+      "line": 50,
+      "location": "finalPrice",
+      "status": "KILLED",
+      "description": "removed conditional - replaced comparison check with false → KILLED",
+      "killed_by": "mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:zeroGroupThrows()]"
+    },
+    {
+      "line": 54,
+      "location": "finalPrice",
+      "status": "KILLED",
+      "description": "removed conditional - replaced equality check with false → KILLED",
+      "killed_by": "mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:weekendCostsMore()]"
+    },
+    {
+      "line": 54,
+      "location": "finalPrice",
+      "status": "KILLED",
+      "description": "removed conditional - replaced equality check with true → KILLED",
+      "killed_by": "mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:weekendCostsMore()]"
+    },
+    {
+      "line": 55,
+      "location": "finalPrice",
+      "status": "KILLED",
+      "description": "Replaced integer addition with subtraction → KILLED",
+      "killed_by": "mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:weekendCostsMore()]"
+    },
+    {
+      "line": 55,
+      "location": "finalPrice",
+      "status": "KILLED",
+      "description": "Replaced integer division with multiplication → KILLED",
+      "killed_by": "mn.edu.must.sqat.TicketPricingSpecTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingSpecTest]/[test-template:finalPriceCombinesAgeWeekendAndGroup(int, boolean, int, int)]/[test-template-invocation:#7]"
+    },
+    {
+      "line": 55,
+      "location": "finalPrice",
+      "status": "KILLED",
+      "description": "Replaced integer multiplication with division → KILLED",
+      "killed_by": "mn.edu.must.sqat.TicketPricingSpecTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingSpecTest]/[test-template:finalPriceCombinesAgeWeekendAndGroup(int, boolean, int, int)]/[test-template-invocation:#7]"
+    },
+    {
+      "line": 57,
+      "location": "finalPrice",
+      "status": "KILLED",
+      "description": "removed conditional - replaced comparison check with false → KILLED",
+      "killed_by": "mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:groupDiscountWeekday()]"
+    },
+    {
+      "line": 57,
+      "location": "finalPrice",
+      "status": "KILLED",
+      "description": "changed conditional boundary → KILLED",
+      "killed_by": "mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:groupDiscountWeekday()]"
+    },
+    {
+      "line": 57,
+      "location": "finalPrice",
+      "status": "KILLED",
+      "description": "removed conditional - replaced comparison check with true → KILLED",
+      "killed_by": "mn.edu.must.sqat.TicketPricingSpecTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingSpecTest]/[test-template:adultPriceAtGroupBoundaries(boolean, int, int)]/[test-template-invocation:#2]"
+    },
+    {
+      "line": 58,
+      "location": "finalPrice",
+      "status": "KILLED",
+      "description": "Replaced integer multiplication with division → KILLED",
+      "killed_by": "mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:groupDiscountWeekday()]"
+    },
+    {
+      "line": 58,
+      "location": "finalPrice",
+      "status": "KILLED",
+      "description": "Replaced integer division with multiplication → KILLED",
+      "killed_by": "mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:groupDiscountWeekday()]"
+    },
+    {
+      "line": 60,
+      "location": "finalPrice",
+      "status": "KILLED",
+      "description": "replaced int return with 0 for mn/edu/must/sqat/TicketPricing::finalPrice → KILLED",
+      "killed_by": "mn.edu.must.sqat.TicketPricingTest.[engine:junit-jupiter]/[class:mn.edu.must.sqat.TicketPricingTest]/[method:weekendCostsMore()]"
+    }
+  ]
+}

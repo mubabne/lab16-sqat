@@ -1,0 +1,836 @@
+build	Set up job	﻿2026-12-18T03:07:24.1908627Z Current runner version: '2.338.2'
+build	Set up job	2026-12-18T03:07:24.1938232Z ##[group]Runner Image Provisioner
+build	Set up job	2026-12-18T03:07:24.1939445Z Hosted Compute Agent
+build	Set up job	2026-12-18T03:07:24.1940191Z Version: 20261111.635
+build	Set up job	2026-12-18T03:07:24.1941020Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+build	Set up job	2026-12-18T03:07:24.1941959Z Build Date: 2026-11-11T01:49:01Z
+build	Set up job	2026-12-18T03:07:24.1942811Z Worker ID: {bf95e51c-babd-42e7-96d7-7ef799ed770c}
+build	Set up job	2026-12-18T03:07:24.1943839Z Region: eastus2
+build	Set up job	2026-12-18T03:07:24.1944580Z Cloud: Azure
+build	Set up job	2026-12-18T03:07:24.1945230Z ##[endgroup]
+build	Set up job	2026-12-18T03:07:24.1947219Z ##[group]Operating System
+build	Set up job	2026-12-18T03:07:24.1948061Z Ubuntu
+build	Set up job	2026-12-18T03:07:24.1948827Z 26.04.1
+build	Set up job	2026-12-18T03:07:24.1949506Z LTS
+build	Set up job	2026-12-18T03:07:24.1950131Z ##[endgroup]
+build	Set up job	2026-12-18T03:07:24.1950928Z ##[group]Runner Image
+build	Set up job	2026-12-18T03:07:24.1951693Z Image: ubuntu-26.04
+build	Set up job	2026-12-18T03:07:24.1952499Z Version: 20261129.15.1
+build	Set up job	2026-12-18T03:07:24.1953894Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+build	Set up job	2026-12-18T03:07:24.1956275Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+build	Set up job	2026-12-18T03:07:24.1957527Z ##[endgroup]
+build	Set up job	2026-12-18T03:07:24.1959057Z ##[group]GITHUB_TOKEN Permissions
+build	Set up job	2026-12-18T03:07:24.1961576Z Contents: read
+build	Set up job	2026-12-18T03:07:24.1962408Z Metadata: read
+build	Set up job	2026-12-18T03:07:24.1963134Z ##[endgroup]
+build	Set up job	2026-12-18T03:07:24.1965585Z Secret source: Actions
+build	Set up job	2026-12-18T03:07:24.1967112Z Cache mode: write
+build	Set up job	2026-12-18T03:07:24.1968381Z Prepare workflow directory
+build	Set up job	2026-12-18T03:07:24.2346103Z Prepare all required actions
+build	Set up job	2026-12-18T03:07:24.2427186Z Getting action download info
+build	Set up job	2026-12-18T03:07:24.5041859Z Download action repository 'actions/checkout@v7' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+build	Set up job	2026-12-18T03:07:24.5866842Z Download action repository 'actions/setup-java@v6' (SHA:d1374f8ac74474200d16ef8ecee22c7ae7a51880)
+build	Set up job	2026-12-18T03:07:25.1063304Z Complete job name: build
+build	Run actions/checkout@v7	﻿2026-12-18T03:07:25.1840063Z ##[group]Run actions/checkout@v7
+build	Run actions/checkout@v7	2026-12-18T03:07:25.1840891Z with:
+build	Run actions/checkout@v7	2026-12-18T03:07:25.1841276Z   repository: mubabne/lab16-sqat
+build	Run actions/checkout@v7	2026-12-18T03:07:25.1845622Z   token: ***
+build	Run actions/checkout@v7	2026-12-18T03:07:25.1846378Z   ssh-strict: true
+build	Run actions/checkout@v7	2026-12-18T03:07:25.1846843Z   ssh-user: git
+build	Run actions/checkout@v7	2026-12-18T03:07:25.1847263Z   persist-credentials: true
+build	Run actions/checkout@v7	2026-12-18T03:07:25.1847713Z   clean: true
+build	Run actions/checkout@v7	2026-12-18T03:07:25.1848131Z   sparse-checkout-cone-mode: true
+build	Run actions/checkout@v7	2026-12-18T03:07:25.1848616Z   fetch-depth: 1
+build	Run actions/checkout@v7	2026-12-18T03:07:25.1848991Z   fetch-tags: false
+build	Run actions/checkout@v7	2026-12-18T03:07:25.1849373Z   show-progress: true
+build	Run actions/checkout@v7	2026-12-18T03:07:25.1849766Z   lfs: false
+build	Run actions/checkout@v7	2026-12-18T03:07:25.1850118Z   submodules: false
+build	Run actions/checkout@v7	2026-12-18T03:07:25.1850878Z   set-safe-directory: true
+build	Run actions/checkout@v7	2026-12-18T03:07:25.1851360Z   allow-unsafe-pr-checkout: false
+build	Run actions/checkout@v7	2026-12-18T03:07:25.1852140Z ##[endgroup]
+build	Run actions/checkout@v7	2026-12-18T03:07:25.5135053Z Syncing repository: mubabne/lab16-sqat
+build	Run actions/checkout@v7	2026-12-18T03:07:25.5137359Z ##[group]Getting Git version info
+build	Run actions/checkout@v7	2026-12-18T03:07:25.5138469Z Working directory is '/home/runner/work/lab16-sqat/lab16-sqat'
+build	Run actions/checkout@v7	2026-12-18T03:07:25.5140067Z [command]/usr/bin/git version
+build	Run actions/checkout@v7	2026-12-18T03:07:25.5140845Z git version 2.56.1
+build	Run actions/checkout@v7	2026-12-18T03:07:25.5155254Z ##[endgroup]
+build	Run actions/checkout@v7	2026-12-18T03:07:25.5165544Z Temporarily overriding HOME='/home/runner/work/_temp/2df9c749-a092-4808-a156-e544ba536837' before making global git config changes
+build	Run actions/checkout@v7	2026-12-18T03:07:25.5167386Z Adding repository directory to the temporary git global config as a safe directory
+build	Run actions/checkout@v7	2026-12-18T03:07:25.5169693Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/lab16-sqat/lab16-sqat
+build	Run actions/checkout@v7	2026-12-18T03:07:25.5244619Z Deleting the contents of '/home/runner/work/lab16-sqat/lab16-sqat'
+build	Run actions/checkout@v7	2026-12-18T03:07:25.5247393Z ##[group]Determining repository object format
+build	Run actions/checkout@v7	2026-12-18T03:07:25.5249015Z ##[endgroup]
+build	Run actions/checkout@v7	2026-12-18T03:07:25.5250198Z ##[group]Initializing the repository
+build	Run actions/checkout@v7	2026-12-18T03:07:25.5253533Z [command]/usr/bin/git init /home/runner/work/lab16-sqat/lab16-sqat
+build	Run actions/checkout@v7	2026-12-18T03:07:25.5408102Z hint: Using 'master' as the name for the initial branch. This default branch name
+build	Run actions/checkout@v7	2026-12-18T03:07:25.5411084Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+build	Run actions/checkout@v7	2026-12-18T03:07:25.5412828Z hint: to use in all of your new repositories, which will suppress this warning,
+build	Run actions/checkout@v7	2026-12-18T03:07:25.5414235Z hint: call:
+build	Run actions/checkout@v7	2026-12-18T03:07:25.5415195Z hint:
+build	Run actions/checkout@v7	2026-12-18T03:07:25.5416215Z hint: 	git config --global init.defaultBranch <name>
+build	Run actions/checkout@v7	2026-12-18T03:07:25.5417165Z hint:
+build	Run actions/checkout@v7	2026-12-18T03:07:25.5418036Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+build	Run actions/checkout@v7	2026-12-18T03:07:25.5419543Z hint: 'development'. The just-created branch can be renamed via this command:
+build	Run actions/checkout@v7	2026-12-18T03:07:25.5420707Z hint:
+build	Run actions/checkout@v7	2026-12-18T03:07:25.5421284Z hint: 	git branch -m <name>
+build	Run actions/checkout@v7	2026-12-18T03:07:25.5422078Z hint:
+build	Run actions/checkout@v7	2026-12-18T03:07:25.5423024Z hint: Disable this message with "git config set advice.defaultBranchName false"
+build	Run actions/checkout@v7	2026-12-18T03:07:25.5424695Z Initialized empty Git repository in /home/runner/work/lab16-sqat/lab16-sqat/.git/
+build	Run actions/checkout@v7	2026-12-18T03:07:25.5437300Z [command]/usr/bin/git remote add origin https://github.com/mubabne/lab16-sqat
+build	Run actions/checkout@v7	2026-12-18T03:07:25.5489125Z ##[endgroup]
+build	Run actions/checkout@v7	2026-12-18T03:07:25.5490142Z ##[group]Disabling automatic garbage collection
+build	Run actions/checkout@v7	2026-12-18T03:07:25.5493000Z [command]/usr/bin/git config --local gc.auto 0
+build	Run actions/checkout@v7	2026-12-18T03:07:25.5528537Z ##[endgroup]
+build	Run actions/checkout@v7	2026-12-18T03:07:25.5529772Z ##[group]Setting up auth
+build	Run actions/checkout@v7	2026-12-18T03:07:25.5530494Z Removing SSH command configuration
+build	Run actions/checkout@v7	2026-12-18T03:07:25.5534084Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+build	Run actions/checkout@v7	2026-12-18T03:07:25.5587247Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+build	Run actions/checkout@v7	2026-12-18T03:07:25.6008695Z Removing HTTP extra header
+build	Run actions/checkout@v7	2026-12-18T03:07:25.6013296Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+build	Run actions/checkout@v7	2026-12-18T03:07:25.6046342Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+build	Run actions/checkout@v7	2026-12-18T03:07:25.6295258Z Removing includeIf entries pointing to credentials config files
+build	Run actions/checkout@v7	2026-12-18T03:07:25.6299724Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+build	Run actions/checkout@v7	2026-12-18T03:07:25.6330299Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+build	Run actions/checkout@v7	2026-12-18T03:07:25.6563497Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-649acf32-3ebf-4266-9900-258a0b559255.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+build	Run actions/checkout@v7	2026-12-18T03:07:25.6596138Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/lab16-sqat/lab16-sqat/.git.path /home/runner/work/_temp/git-credentials-649acf32-3ebf-4266-9900-258a0b559255.config
+build	Run actions/checkout@v7	2026-12-18T03:07:25.6622761Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/lab16-sqat/lab16-sqat/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-649acf32-3ebf-4266-9900-258a0b559255.config
+build	Run actions/checkout@v7	2026-12-18T03:07:25.6662302Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-649acf32-3ebf-4266-9900-258a0b559255.config
+build	Run actions/checkout@v7	2026-12-18T03:07:25.6690336Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-649acf32-3ebf-4266-9900-258a0b559255.config
+build	Run actions/checkout@v7	2026-12-18T03:07:25.6939529Z ##[endgroup]
+build	Run actions/checkout@v7	2026-12-18T03:07:25.6940275Z ##[group]Fetching the repository
+build	Run actions/checkout@v7	2026-12-18T03:07:25.6945158Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +55237e9d9b73821b4774bbb3f1492a36cf25d304:refs/remotes/pull/1/merge
+build	Run actions/checkout@v7	2026-12-18T03:07:26.0169114Z From https://github.com/mubabne/lab16-sqat
+build	Run actions/checkout@v7	2026-12-18T03:07:26.0170575Z  * [new ref]         55237e9d9b73821b4774bbb3f1492a36cf25d304 -> pull/1/merge
+build	Run actions/checkout@v7	2026-12-18T03:07:26.0173583Z ##[endgroup]
+build	Run actions/checkout@v7	2026-12-18T03:07:26.0174516Z ##[group]Determining the checkout info
+build	Run actions/checkout@v7	2026-12-18T03:07:26.0175518Z ##[endgroup]
+build	Run actions/checkout@v7	2026-12-18T03:07:26.0178050Z [command]/usr/bin/git sparse-checkout disable
+build	Run actions/checkout@v7	2026-12-18T03:07:26.0224794Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+build	Run actions/checkout@v7	2026-12-18T03:07:26.0252027Z ##[group]Checking out the ref
+build	Run actions/checkout@v7	2026-12-18T03:07:26.0254995Z [command]/usr/bin/git checkout --progress --force refs/remotes/pull/1/merge
+build	Run actions/checkout@v7	2026-12-18T03:07:26.0310970Z Note: switching to 'refs/remotes/pull/1/merge'.
+build	Run actions/checkout@v7	2026-12-18T03:07:26.0312004Z 
+build	Run actions/checkout@v7	2026-12-18T03:07:26.0312837Z You are in 'detached HEAD' state. You can look around, make experimental
+build	Run actions/checkout@v7	2026-12-18T03:07:26.0314833Z changes and commit them, and you can discard any commits you make in this
+build	Run actions/checkout@v7	2026-12-18T03:07:26.0316868Z state without impacting any branches by switching back to a branch.
+build	Run actions/checkout@v7	2026-12-18T03:07:26.0317744Z 
+build	Run actions/checkout@v7	2026-12-18T03:07:26.0318443Z If you want to create a new branch to retain commits you create, you may
+build	Run actions/checkout@v7	2026-12-18T03:07:26.0320373Z do so (now or later) by using -c with the switch command. Example:
+build	Run actions/checkout@v7	2026-12-18T03:07:26.0321181Z 
+build	Run actions/checkout@v7	2026-12-18T03:07:26.0321569Z   git switch -c <new-branch-name>
+build	Run actions/checkout@v7	2026-12-18T03:07:26.0322276Z 
+build	Run actions/checkout@v7	2026-12-18T03:07:26.0322765Z Or undo this operation with:
+build	Run actions/checkout@v7	2026-12-18T03:07:26.0323420Z 
+build	Run actions/checkout@v7	2026-12-18T03:07:26.0323920Z   git switch -
+build	Run actions/checkout@v7	2026-12-18T03:07:26.0324474Z 
+build	Run actions/checkout@v7	2026-12-18T03:07:26.0325295Z Turn off this advice by setting config variable advice.detachedHead to false
+build	Run actions/checkout@v7	2026-12-18T03:07:26.0326711Z 
+build	Run actions/checkout@v7	2026-12-18T03:07:26.0328006Z HEAD is now at 55237e9 Merge 6a4b781fadbeb047db8751b7c05719413a175879 into ff7286f2236fdb1bc9cc4bc16a824344128052f8
+build	Run actions/checkout@v7	2026-12-18T03:07:26.0331965Z ##[endgroup]
+build	Run actions/checkout@v7	2026-12-18T03:07:26.0360966Z [command]/usr/bin/git log -1 --format=%H
+build	Run actions/checkout@v7	2026-12-18T03:07:26.0383860Z 55237e9d9b73821b4774bbb3f1492a36cf25d304
+build	Run actions/setup-java@v6	﻿2026-12-18T03:07:26.0899959Z ##[group]Run actions/setup-java@v6
+build	Run actions/setup-java@v6	2026-12-18T03:07:26.0900911Z with:
+build	Run actions/setup-java@v6	2026-12-18T03:07:26.0901617Z   distribution: temurin
+build	Run actions/setup-java@v6	2026-12-18T03:07:26.0902435Z   java-version: 17
+build	Run actions/setup-java@v6	2026-12-18T03:07:26.0903178Z   cache: maven
+build	Run actions/setup-java@v6	2026-12-18T03:07:26.0903906Z   java-package: jdk
+build	Run actions/setup-java@v6	2026-12-18T03:07:26.0904681Z   check-latest: false
+build	Run actions/setup-java@v6	2026-12-18T03:07:26.0905484Z   force-download: false
+build	Run actions/setup-java@v6	2026-12-18T03:07:26.0906407Z   set-default: true
+build	Run actions/setup-java@v6	2026-12-18T03:07:26.0907180Z   server-id: github
+build	Run actions/setup-java@v6	2026-12-18T03:07:26.0908022Z   mvn-repositories-include-central: true
+build	Run actions/setup-java@v6	2026-12-18T03:07:26.0909094Z   mvn-repositories-prioritize-central: true
+build	Run actions/setup-java@v6	2026-12-18T03:07:26.0910120Z   overwrite-settings: true
+build	Run actions/setup-java@v6	2026-12-18T03:07:26.0910971Z   cache-read-only: false
+build	Run actions/setup-java@v6	2026-12-18T03:07:26.0911789Z   job-status: success
+build	Run actions/setup-java@v6	2026-12-18T03:07:26.0919239Z   token: ***
+build	Run actions/setup-java@v6	2026-12-18T03:07:26.0920037Z   show-download-progress: false
+build	Run actions/setup-java@v6	2026-12-18T03:07:26.0920942Z   problem-matcher: false
+build	Run actions/setup-java@v6	2026-12-18T03:07:26.0921765Z ##[endgroup]
+build	Run actions/setup-java@v6	2026-12-18T03:07:26.1577239Z ##[group]Installed distributions
+build	Run actions/setup-java@v6	2026-12-18T03:07:26.1986139Z Resolved Java 17.0.21+2 from tool-cache
+build	Run actions/setup-java@v6	2026-12-18T03:07:26.1987333Z Setting Java 17.0.21+2 as the default
+build	Run actions/setup-java@v6	2026-12-18T03:07:26.1992166Z 
+build	Run actions/setup-java@v6	2026-12-18T03:07:26.1992761Z Java configuration:
+build	Run actions/setup-java@v6	2026-12-18T03:07:26.1994017Z   Distribution: temurin
+build	Run actions/setup-java@v6	2026-12-18T03:07:26.1995280Z   Version: 17.0.21+2
+build	Run actions/setup-java@v6	2026-12-18T03:07:26.1997105Z   Path: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+build	Run actions/setup-java@v6	2026-12-18T03:07:26.1998486Z 
+build	Run actions/setup-java@v6	2026-12-18T03:07:26.2039124Z ##[endgroup]
+build	Run actions/setup-java@v6	2026-12-18T03:07:26.2080876Z Creating settings.xml with server-id: github
+build	Run actions/setup-java@v6	2026-12-18T03:07:26.2083364Z Creating toolchains.xml for JDK version 17 from temurin
+build	Run actions/setup-java@v6	2026-12-18T03:07:26.2093526Z Writing to /home/runner/.m2/settings.xml
+build	Run actions/setup-java@v6	2026-12-18T03:07:26.2100263Z Writing to /home/runner/.m2/toolchains.xml
+build	Run actions/setup-java@v6	2026-12-18T03:07:26.2111596Z Configured MAVEN_ARGS to include -ntp to suppress Maven transfer progress logs. Set 'show-download-progress: true' to keep the download progress output.
+build	Run actions/setup-java@v6	2026-12-18T03:07:26.3263146Z Cache hit for: setup-java-Linux-x64-maven-660c7ad28e94182fc3a32ba18e9abc2d517eb1ab3ce7c096ac9df5f76d88b496
+build	Run actions/setup-java@v6	2026-12-18T03:07:26.6067051Z Received 39708913 of 39708913 (100.0%), 157.8 MBs/sec
+build	Run actions/setup-java@v6	2026-12-18T03:07:26.6070238Z Cache Size: ~38 MB (39708913 B)
+build	Run actions/setup-java@v6	2026-12-18T03:07:26.6092458Z [command]/usr/bin/tar -xf /home/runner/work/_temp/09d88a15-6e66-4db8-9e32-ad18685ba8b0/cache.tzst -P -C /home/runner/work/lab16-sqat/lab16-sqat --use-compress-program unzstd
+build	Run actions/setup-java@v6	2026-12-18T03:07:26.7174241Z Cache restored successfully
+build	Run actions/setup-java@v6	2026-12-18T03:07:26.7194342Z Cache restored from key: setup-java-Linux-x64-maven-660c7ad28e94182fc3a32ba18e9abc2d517eb1ab3ce7c096ac9df5f76d88b496
+build	Build, style check, test, coverage	﻿2026-12-18T03:07:26.7428521Z ##[group]Run mvn -B verify
+build	Build, style check, test, coverage	2026-12-18T03:07:26.7429539Z ^[[36;1mmvn -B verify^[[0m
+build	Build, style check, test, coverage	2026-12-18T03:07:26.7467670Z shell: /usr/bin/bash -e {0}
+build	Build, style check, test, coverage	2026-12-18T03:07:26.7468566Z env:
+build	Build, style check, test, coverage	2026-12-18T03:07:26.7469584Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+build	Build, style check, test, coverage	2026-12-18T03:07:26.7471169Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+build	Build, style check, test, coverage	2026-12-18T03:07:26.7472442Z   MAVEN_ARGS: -ntp
+build	Build, style check, test, coverage	2026-12-18T03:07:26.7473201Z ##[endgroup]
+build	Build, style check, test, coverage	2026-12-18T03:07:31.5678861Z [INFO] Scanning for projects...
+build	Build, style check, test, coverage	2026-12-18T03:07:31.6469150Z [INFO] 
+build	Build, style check, test, coverage	2026-12-18T03:07:31.6469798Z [INFO] --------------------< mn.edu.must.sqat:lab16-final >--------------------
+build	Build, style check, test, coverage	2026-12-18T03:07:31.6481997Z [INFO] Building lab16-final 1.0
+build	Build, style check, test, coverage	2026-12-18T03:07:31.6484160Z [INFO]   from pom.xml
+build	Build, style check, test, coverage	2026-12-18T03:07:31.6486460Z [INFO] --------------------------------[ jar ]---------------------------------
+build	Build, style check, test, coverage	2026-12-18T03:07:31.8219054Z [INFO] 
+build	Build, style check, test, coverage	2026-12-18T03:07:31.8237154Z [INFO] --- checkstyle:3.3.1:check (checkstyle-check) @ lab16-final ---
+build	Build, style check, test, coverage	2026-12-18T03:07:33.4624052Z [INFO] Starting audit...
+build	Build, style check, test, coverage	2026-12-18T03:07:33.4647158Z Audit done.
+build	Build, style check, test, coverage	2026-12-18T03:07:33.4727138Z [INFO] You have 0 Checkstyle violations.
+build	Build, style check, test, coverage	2026-12-18T03:07:33.4756683Z [INFO] 
+build	Build, style check, test, coverage	2026-12-18T03:07:33.4766926Z [INFO] --- jacoco:0.8.12:prepare-agent (default) @ lab16-final ---
+build	Build, style check, test, coverage	2026-12-18T03:07:33.5348816Z [INFO] argLine set to -javaagent:/home/runner/.m2/repository/org/jacoco/org.jacoco.agent/0.8.12/org.jacoco.agent-0.8.12-runtime.jar=destfile=/home/runner/work/lab16-sqat/lab16-sqat/target/jacoco.exec
+build	Build, style check, test, coverage	2026-12-18T03:07:33.5376802Z [INFO] 
+build	Build, style check, test, coverage	2026-12-18T03:07:33.5391315Z [INFO] --- resources:3.4.0:resources (default-resources) @ lab16-final ---
+build	Build, style check, test, coverage	2026-12-18T03:07:33.6049547Z [INFO] skip non existing resourceDirectory /home/runner/work/lab16-sqat/lab16-sqat/src/main/resources
+build	Build, style check, test, coverage	2026-12-18T03:07:33.6050855Z [INFO] 
+build	Build, style check, test, coverage	2026-12-18T03:07:33.6051558Z [INFO] --- compiler:3.15.0:compile (default-compile) @ lab16-final ---
+build	Build, style check, test, coverage	2026-12-18T03:07:33.7492207Z [INFO] Recompiling the module because of changed source code.
+build	Build, style check, test, coverage	2026-12-18T03:07:33.7569554Z [INFO] Compiling 1 source file with javac [debug release 17] to target/classes
+build	Build, style check, test, coverage	2026-12-18T03:07:34.6508297Z [INFO] 
+build	Build, style check, test, coverage	2026-12-18T03:07:34.6514580Z [INFO] --- resources:3.4.0:testResources (default-testResources) @ lab16-final ---
+build	Build, style check, test, coverage	2026-12-18T03:07:34.6549969Z [INFO] skip non existing resourceDirectory /home/runner/work/lab16-sqat/lab16-sqat/src/test/resources
+build	Build, style check, test, coverage	2026-12-18T03:07:34.6556712Z [INFO] 
+build	Build, style check, test, coverage	2026-12-18T03:07:34.6559753Z [INFO] --- compiler:3.15.0:testCompile (default-testCompile) @ lab16-final ---
+build	Build, style check, test, coverage	2026-12-18T03:07:34.6640556Z [INFO] Recompiling the module because of changed dependency.
+build	Build, style check, test, coverage	2026-12-18T03:07:34.6647361Z [INFO] Compiling 2 source files with javac [debug release 17] to target/test-classes
+build	Build, style check, test, coverage	2026-12-18T03:07:34.8787074Z [INFO] 
+build	Build, style check, test, coverage	2026-12-18T03:07:34.8817227Z [INFO] --- surefire:3.2.5:test (default-test) @ lab16-final ---
+build	Build, style check, test, coverage	2026-12-18T03:07:35.0364967Z [INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+build	Build, style check, test, coverage	2026-12-18T03:07:35.0960922Z [INFO] 
+build	Build, style check, test, coverage	2026-12-18T03:07:35.0986934Z [INFO] -------------------------------------------------------
+build	Build, style check, test, coverage	2026-12-18T03:07:35.1016642Z [INFO]  T E S T S
+build	Build, style check, test, coverage	2026-12-18T03:07:35.1036746Z [INFO] -------------------------------------------------------
+build	Build, style check, test, coverage	2026-12-18T03:07:36.7683854Z [INFO] Running mn.edu.must.sqat.TicketPricingSpecTest
+build	Build, style check, test, coverage	2026-12-18T03:07:37.1984050Z [ERROR] Tests run: 53, Failures: 13, Errors: 0, Skipped: 0, Time elapsed: 0.392 s <<< FAILURE! -- in mn.edu.must.sqat.TicketPricingSpecTest
+build	Build, style check, test, coverage	2026-12-18T03:07:37.1986303Z [ERROR] mn.edu.must.sqat.TicketPricingSpecTest.adultPriceAtGroupBoundaries(boolean, int, int)[6] -- Time elapsed: 0.011 s <<< FAILURE!
+build	Build, style check, test, coverage	2026-12-18T03:07:37.1987614Z org.opentest4j.AssertionFailedError: expected: <12000> but was: <10500>
+build	Build, style check, test, coverage	2026-12-18T03:07:37.1988582Z 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.1989597Z 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.1990941Z 	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.1991755Z 	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.1992575Z 	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:145)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.1993375Z 	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:531)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.1994366Z 	at mn.edu.must.sqat.TicketPricingSpecTest.adultPriceAtGroupBoundaries(TicketPricingSpecTest.java:40)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.1995377Z 	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.1996325Z 	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:183)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.1997400Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.1998419Z 	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2011217Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2012378Z 	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:183)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2013156Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2013934Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2014700Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2015522Z 	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2016533Z 	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2017366Z 	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2018146Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2018919Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2019682Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2020508Z 	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2021315Z 	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2022106Z 	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2022942Z 	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:150)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2023773Z 	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:173)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2024573Z 	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2025317Z 	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2026214Z 	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2026986Z 	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2027783Z 	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2029515Z 	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2030633Z 	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:150)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2031425Z 	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:173)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2032192Z 	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2032933Z 	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2033572Z 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2034348Z 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2034662Z 
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2035233Z [ERROR] mn.edu.must.sqat.TicketPricingSpecTest.adultPriceAtGroupBoundaries(boolean, int, int)[7] -- Time elapsed: 0.003 s <<< FAILURE!
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2036355Z org.opentest4j.AssertionFailedError: expected: <12000> but was: <10500>
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2037084Z 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2037979Z 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2038783Z 	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2039455Z 	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2040104Z 	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:145)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2040745Z 	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:531)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2041565Z 	at mn.edu.must.sqat.TicketPricingSpecTest.adultPriceAtGroupBoundaries(TicketPricingSpecTest.java:40)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2042328Z 	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2042948Z 	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:183)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2043676Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2044432Z 	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2045158Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2046917Z 	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:183)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2047698Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2048448Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2049210Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2049987Z 	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2050803Z 	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2051572Z 	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2052359Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2053126Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2053915Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2054813Z 	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2055592Z 	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2056510Z 	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2057328Z 	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:150)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2058150Z 	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:173)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2059168Z 	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2059904Z 	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2060706Z 	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2061505Z 	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2062301Z 	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2063234Z 	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2064044Z 	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:150)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2064876Z 	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:173)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2065675Z 	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2066494Z 	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2067026Z 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2067482Z 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2067752Z 
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2068272Z [ERROR] mn.edu.must.sqat.TicketPricingSpecTest.adultPriceAtGroupBoundaries(boolean, int, int)[8] -- Time elapsed: 0.002 s <<< FAILURE!
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2069076Z org.opentest4j.AssertionFailedError: expected: <10200> but was: <8925>
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2069699Z 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2070450Z 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2071149Z 	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2071726Z 	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2072301Z 	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:145)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2072906Z 	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:531)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2073645Z 	at mn.edu.must.sqat.TicketPricingSpecTest.adultPriceAtGroupBoundaries(TicketPricingSpecTest.java:40)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2074393Z 	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2074976Z 	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:183)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2075691Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2078496Z 	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2079296Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2080053Z 	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:183)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2080839Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2081582Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2082314Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2083106Z 	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2083964Z 	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2084692Z 	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2085434Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2086335Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2087083Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2088095Z 	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2088915Z 	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2089683Z 	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2090514Z 	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:150)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2091509Z 	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:173)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2092301Z 	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2093060Z 	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2093823Z 	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2094616Z 	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2095435Z 	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2096386Z 	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2097199Z 	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:150)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2098047Z 	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:173)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2098868Z 	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2099621Z 	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2100286Z 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2100823Z 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2101163Z 
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2101773Z [ERROR] mn.edu.must.sqat.TicketPricingSpecTest.adultPriceAtGroupBoundaries(boolean, int, int)[9] -- Time elapsed: 0.001 s <<< FAILURE!
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2102749Z org.opentest4j.AssertionFailedError: expected: <10200> but was: <8925>
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2103513Z 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2104442Z 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2105303Z 	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2106259Z 	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2106943Z 	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:145)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2107626Z 	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:531)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2108461Z 	at mn.edu.must.sqat.TicketPricingSpecTest.adultPriceAtGroupBoundaries(TicketPricingSpecTest.java:40)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2109239Z 	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2109870Z 	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:183)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2110627Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2111380Z 	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2112129Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2112870Z 	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:183)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2113599Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2114343Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2115087Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2116167Z 	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2116978Z 	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2117740Z 	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2118466Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2119379Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2120110Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2120909Z 	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2121637Z 	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2122373Z 	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2123162Z 	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:150)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2123921Z 	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:173)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2124694Z 	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2125410Z 	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2126300Z 	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2127092Z 	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2127854Z 	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2128629Z 	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2129420Z 	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:150)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2130226Z 	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:173)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2130996Z 	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2131704Z 	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2132344Z 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2132882Z 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2133189Z 
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2133754Z [ERROR] mn.edu.must.sqat.TicketPricingSpecTest.adultPriceAtGroupBoundaries(boolean, int, int)[10] -- Time elapsed: 0.001 s <<< FAILURE!
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2134637Z org.opentest4j.AssertionFailedError: expected: <10200> but was: <8925>
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2135362Z 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2136362Z 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2137076Z 	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2137628Z 	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2138274Z 	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:145)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2138908Z 	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:531)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2139744Z 	at mn.edu.must.sqat.TicketPricingSpecTest.adultPriceAtGroupBoundaries(TicketPricingSpecTest.java:40)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2140524Z 	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2141161Z 	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:183)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2141877Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2142959Z 	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2143687Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2144408Z 	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:183)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2145134Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2146016Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2146933Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2147729Z 	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2148537Z 	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2149308Z 	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2150049Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2150732Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2151175Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2151630Z 	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2152109Z 	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2152565Z 	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2153037Z 	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:150)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2153580Z 	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:173)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2154080Z 	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2154534Z 	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2154975Z 	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2155450Z 	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2156367Z 	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2157178Z 	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2157948Z 	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:150)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2158745Z 	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:173)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2159533Z 	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2160248Z 	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2160849Z 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2161361Z 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2161662Z 
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2162294Z [ERROR] mn.edu.must.sqat.TicketPricingSpecTest.finalPriceCombinesAgeWeekendAndGroup(int, boolean, int, int)[7] -- Time elapsed: 0.001 s <<< FAILURE!
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2163292Z org.opentest4j.AssertionFailedError: expected: <6000> but was: <5250>
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2163998Z 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2164856Z 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2165625Z 	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2166450Z 	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2167358Z 	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:145)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2167988Z 	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:531)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2168836Z 	at mn.edu.must.sqat.TicketPricingSpecTest.finalPriceCombinesAgeWeekendAndGroup(TicketPricingSpecTest.java:63)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2169680Z 	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2170290Z 	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:183)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2171193Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2171931Z 	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2172641Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2173352Z 	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:183)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2174072Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2174800Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2175528Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2176533Z 	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2177250Z 	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2177936Z 	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2178652Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2179364Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2180066Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2180844Z 	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2181621Z 	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2182383Z 	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2183182Z 	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:150)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2184053Z 	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:173)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2184834Z 	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2185551Z 	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2189754Z 	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2190599Z 	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2222237Z 	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2223157Z 	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2223974Z 	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:150)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2224792Z 	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:173)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2225573Z 	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2226503Z 	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2227148Z 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2227681Z 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2228258Z 
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2228993Z [ERROR] mn.edu.must.sqat.TicketPricingSpecTest.finalPriceCombinesAgeWeekendAndGroup(int, boolean, int, int)[8] -- Time elapsed: 0.001 s <<< FAILURE!
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2229987Z org.opentest4j.AssertionFailedError: expected: <5100> but was: <4462>
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2230702Z 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2231580Z 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2232503Z 	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2233153Z 	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2233792Z 	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:145)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2234446Z 	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:531)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2235309Z 	at mn.edu.must.sqat.TicketPricingSpecTest.finalPriceCombinesAgeWeekendAndGroup(TicketPricingSpecTest.java:63)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2236298Z 	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2236942Z 	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:183)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2237707Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2238466Z 	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2239231Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2239974Z 	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:183)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2240721Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2241458Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2242194Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2242980Z 	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2243783Z 	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2244533Z 	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2245266Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2246139Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2246873Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2247649Z 	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2248431Z 	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2249225Z 	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2250032Z 	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:150)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2250852Z 	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:173)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2251634Z 	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2252376Z 	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2253115Z 	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2253893Z 	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2254670Z 	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2255473Z 	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2257386Z 	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:150)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2258228Z 	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:173)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2259026Z 	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2259764Z 	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2260765Z 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2261304Z 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2261625Z 
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2262308Z [ERROR] mn.edu.must.sqat.TicketPricingSpecTest.finalPriceCombinesAgeWeekendAndGroup(int, boolean, int, int)[11] -- Time elapsed: 0.001 s <<< FAILURE!
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2263330Z org.opentest4j.AssertionFailedError: expected: <12000> but was: <10500>
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2264070Z 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2264959Z 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2265755Z 	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2267175Z 	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2267833Z 	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:145)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2268488Z 	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:531)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2269348Z 	at mn.edu.must.sqat.TicketPricingSpecTest.finalPriceCombinesAgeWeekendAndGroup(TicketPricingSpecTest.java:63)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2270200Z 	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2270852Z 	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:183)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2271609Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2272382Z 	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2273146Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2273887Z 	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:183)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2274640Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2275401Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2276733Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2277630Z 	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2278466Z 	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2279258Z 	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2280025Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2281071Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2281833Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2282643Z 	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2283465Z 	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2284318Z 	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2285094Z 	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:150)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2286086Z 	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:173)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2287114Z 	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2287861Z 	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2288606Z 	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2289412Z 	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2290413Z 	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2291202Z 	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2292026Z 	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:150)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2292863Z 	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:173)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2293617Z 	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2294338Z 	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2294971Z 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2295367Z 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2295551Z 
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2296183Z [ERROR] mn.edu.must.sqat.TicketPricingSpecTest.finalPriceCombinesAgeWeekendAndGroup(int, boolean, int, int)[12] -- Time elapsed: 0.001 s <<< FAILURE!
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2296827Z org.opentest4j.AssertionFailedError: expected: <10200> but was: <8925>
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2297285Z 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2297810Z 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2298280Z 	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2298672Z 	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2299072Z 	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:145)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2299452Z 	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:531)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2299957Z 	at mn.edu.must.sqat.TicketPricingSpecTest.finalPriceCombinesAgeWeekendAndGroup(TicketPricingSpecTest.java:63)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2300446Z 	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2300837Z 	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:183)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2301278Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2301717Z 	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2302144Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2302566Z 	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:183)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2302983Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2303405Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2303833Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2304293Z 	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2304759Z 	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2305198Z 	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2305628Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2306247Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2306851Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2307306Z 	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2307760Z 	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2308212Z 	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2308819Z 	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:150)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2309323Z 	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:173)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2309789Z 	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2310215Z 	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2310648Z 	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2311123Z 	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2311576Z 	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2312021Z 	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2312499Z 	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:150)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2312980Z 	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:173)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2313428Z 	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2313869Z 	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2314270Z 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2314590Z 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2314786Z 
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2315172Z [ERROR] mn.edu.must.sqat.TicketPricingSpecTest.finalPriceCombinesAgeWeekendAndGroup(int, boolean, int, int)[15] -- Time elapsed: 0.001 s <<< FAILURE!
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2315937Z org.opentest4j.AssertionFailedError: expected: <4800> but was: <4200>
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2316401Z 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2316918Z 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2317394Z 	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2317788Z 	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2318160Z 	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:145)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2318530Z 	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:531)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2319039Z 	at mn.edu.must.sqat.TicketPricingSpecTest.finalPriceCombinesAgeWeekendAndGroup(TicketPricingSpecTest.java:63)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2319535Z 	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2319909Z 	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:183)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2320346Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2320792Z 	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2321221Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2321642Z 	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:183)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2322056Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2322483Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2323063Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2323531Z 	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2324013Z 	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2324462Z 	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2325009Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2325440Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2326011Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2326513Z 	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2326976Z 	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2327435Z 	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2327917Z 	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:150)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2328396Z 	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:173)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2328855Z 	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2329299Z 	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2329756Z 	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2330220Z 	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2330675Z 	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2331148Z 	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2331622Z 	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:150)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2332102Z 	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:173)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2332557Z 	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2332988Z 	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2333372Z 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2333682Z 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2333874Z 
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2334262Z [ERROR] mn.edu.must.sqat.TicketPricingSpecTest.finalPriceCombinesAgeWeekendAndGroup(int, boolean, int, int)[16] -- Time elapsed: 0.002 s <<< FAILURE!
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2334867Z org.opentest4j.AssertionFailedError: expected: <4080> but was: <3570>
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2335296Z 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2335987Z 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2336484Z 	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2336875Z 	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2337258Z 	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:145)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2337633Z 	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:531)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2338148Z 	at mn.edu.must.sqat.TicketPricingSpecTest.finalPriceCombinesAgeWeekendAndGroup(TicketPricingSpecTest.java:63)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2338632Z 	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2339002Z 	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:183)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2339569Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2340022Z 	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2340451Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2340867Z 	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:183)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2341294Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2341831Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2342269Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2342717Z 	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2343190Z 	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2343636Z 	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2344057Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2344484Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2344908Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2345363Z 	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2345930Z 	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2346448Z 	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2346919Z 	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:150)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2347408Z 	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:173)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2347868Z 	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2348301Z 	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2348733Z 	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2349178Z 	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2349629Z 	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2350069Z 	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2350538Z 	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:150)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2350998Z 	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:173)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2351460Z 	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2351930Z 	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2352303Z 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2352610Z 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2352801Z 
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2353092Z [ERROR] mn.edu.must.sqat.TicketPricingSpecTest.basePriceAtBoundaries(int, int)[5] -- Time elapsed: 0.001 s <<< FAILURE!
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2353594Z org.opentest4j.AssertionFailedError: expected: <5000> but was: <0>
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2354012Z 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2354525Z 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2354987Z 	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2355491Z 	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2356007Z 	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:145)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2356386Z 	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:531)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2356833Z 	at mn.edu.must.sqat.TicketPricingSpecTest.basePriceAtBoundaries(TicketPricingSpecTest.java:23)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2357253Z 	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2357719Z 	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:183)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2358154Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2358584Z 	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2359002Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2359426Z 	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:183)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2359842Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2360263Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2360685Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2361139Z 	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2361602Z 	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2362038Z 	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2362462Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2362894Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2363321Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2363764Z 	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2364217Z 	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2364667Z 	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2365136Z 	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:150)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2365618Z 	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:173)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2366217Z 	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2366648Z 	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2367075Z 	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2367528Z 	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2367979Z 	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2368420Z 	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2368880Z 	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:150)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2369354Z 	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:173)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2369803Z 	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2370222Z 	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2370590Z 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2371022Z 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2371203Z 
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2371500Z [ERROR] mn.edu.must.sqat.TicketPricingSpecTest.basePriceAtBoundaries(int, int)[13] -- Time elapsed: 0.001 s <<< FAILURE!
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2372002Z org.opentest4j.AssertionFailedError: expected: <4000> but was: <10000>
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2372433Z 	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2372937Z 	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2373509Z 	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2373899Z 	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2374285Z 	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:145)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2374656Z 	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:531)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2375104Z 	at mn.edu.must.sqat.TicketPricingSpecTest.basePriceAtBoundaries(TicketPricingSpecTest.java:23)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2375528Z 	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2376034Z 	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:183)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2376464Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2376894Z 	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2377326Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2377752Z 	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.accept(ForEachOps.java:183)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2378167Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2378587Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2379016Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2379459Z 	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2379918Z 	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2380415Z 	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2380852Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2381280Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2381702Z 	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2382153Z 	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2382594Z 	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2383045Z 	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2383511Z 	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:150)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2384024Z 	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:173)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2384481Z 	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2384911Z 	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2385336Z 	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:276)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2385945Z 	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2386445Z 	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2386890Z 	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2387518Z 	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:150)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2387986Z 	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:173)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2388438Z 	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2388862Z 	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2389365Z 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2389736Z 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2390030Z 
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2390188Z [INFO] Running mn.edu.must.sqat.TicketPricingTest
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2390824Z [INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.021 s -- in mn.edu.must.sqat.TicketPricingTest
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2526954Z [INFO] 
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2527292Z [INFO] Results:
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2527490Z [INFO] 
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2528091Z [ERROR] Failures: 
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2528634Z [ERROR]   TicketPricingSpecTest.adultPriceAtGroupBoundaries:40 expected: <10200> but was: <8925>
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2531126Z [ERROR]   TicketPricingSpecTest.adultPriceAtGroupBoundaries:40 expected: <12000> but was: <10500>
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2532085Z [ERROR]   TicketPricingSpecTest.adultPriceAtGroupBoundaries:40 expected: <12000> but was: <10500>
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2532764Z [ERROR]   TicketPricingSpecTest.adultPriceAtGroupBoundaries:40 expected: <10200> but was: <8925>
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2533366Z [ERROR]   TicketPricingSpecTest.adultPriceAtGroupBoundaries:40 expected: <10200> but was: <8925>
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2533988Z [ERROR]   TicketPricingSpecTest.basePriceAtBoundaries:23 expected: <4000> but was: <10000>
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2534554Z [ERROR]   TicketPricingSpecTest.basePriceAtBoundaries:23 expected: <5000> but was: <0>
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2535254Z [ERROR]   TicketPricingSpecTest.finalPriceCombinesAgeWeekendAndGroup:63 expected: <12000> but was: <10500>
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2536184Z [ERROR]   TicketPricingSpecTest.finalPriceCombinesAgeWeekendAndGroup:63 expected: <10200> but was: <8925>
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2536839Z [ERROR]   TicketPricingSpecTest.finalPriceCombinesAgeWeekendAndGroup:63 expected: <4800> but was: <4200>
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2537409Z [ERROR]   TicketPricingSpecTest.finalPriceCombinesAgeWeekendAndGroup:63 expected: <4080> but was: <3570>
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2537975Z [ERROR]   TicketPricingSpecTest.finalPriceCombinesAgeWeekendAndGroup:63 expected: <6000> but was: <5250>
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2538534Z [ERROR]   TicketPricingSpecTest.finalPriceCombinesAgeWeekendAndGroup:63 expected: <5100> but was: <4462>
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2538914Z [INFO] 
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2539121Z [ERROR] Tests run: 61, Failures: 13, Errors: 0, Skipped: 0
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2539384Z [INFO] 
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2587940Z [INFO] ------------------------------------------------------------------------
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2588284Z [INFO] BUILD FAILURE
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2588538Z [INFO] ------------------------------------------------------------------------
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2597105Z [INFO] Total time:  5.731 s
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2598964Z [INFO] Finished at: 2026-12-18T03:07:37Z
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2599281Z [INFO] ------------------------------------------------------------------------
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2604829Z [ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.2.5:test (default-test) on project lab16-final: There are test failures.
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2605664Z [ERROR] 
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2606667Z [ERROR] Please refer to /home/runner/work/lab16-sqat/lab16-sqat/target/surefire-reports for the individual test results.
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2607565Z [ERROR] Please refer to dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2607926Z [ERROR] -> [Help 1]
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2608103Z [ERROR] 
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2608644Z [ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2609041Z [ERROR] Re-run Maven using the -X switch to enable full debug logging.
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2609317Z [ERROR] 
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2609643Z [ERROR] For more information about the errors and possible solutions, please read the following articles:
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2610376Z [ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+build	Build, style check, test, coverage	2026-12-18T03:07:37.2846447Z ##[error]Process completed with exit code 1.
+build	Post Run actions/setup-java@v6	﻿2026-12-18T03:07:37.3003426Z Post job cleanup.
+build	Post Run actions/checkout@v7	﻿2026-12-18T03:07:37.3796656Z Post job cleanup.
+build	Post Run actions/checkout@v7	2026-12-18T03:07:37.4546528Z [command]/usr/bin/git version
+build	Post Run actions/checkout@v7	2026-12-18T03:07:37.4579123Z git version 2.56.1
+build	Post Run actions/checkout@v7	2026-12-18T03:07:37.4609686Z Temporarily overriding HOME='/home/runner/work/_temp/613dcd92-9259-4282-986c-e499f68c4775' before making global git config changes
+build	Post Run actions/checkout@v7	2026-12-18T03:07:37.4610655Z Adding repository directory to the temporary git global config as a safe directory
+build	Post Run actions/checkout@v7	2026-12-18T03:07:37.4613734Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/lab16-sqat/lab16-sqat
+build	Post Run actions/checkout@v7	2026-12-18T03:07:37.4648768Z Removing SSH command configuration
+build	Post Run actions/checkout@v7	2026-12-18T03:07:37.4654420Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+build	Post Run actions/checkout@v7	2026-12-18T03:07:37.4692173Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+build	Post Run actions/checkout@v7	2026-12-18T03:07:37.4984290Z Removing HTTP extra header
+build	Post Run actions/checkout@v7	2026-12-18T03:07:37.4990204Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+build	Post Run actions/checkout@v7	2026-12-18T03:07:37.5029241Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+build	Post Run actions/checkout@v7	2026-12-18T03:07:37.5422929Z Removing includeIf entries pointing to credentials config files
+build	Post Run actions/checkout@v7	2026-12-18T03:07:37.5429131Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+build	Post Run actions/checkout@v7	2026-12-18T03:07:37.5452867Z includeif.gitdir:/home/runner/work/lab16-sqat/lab16-sqat/.git.path
+build	Post Run actions/checkout@v7	2026-12-18T03:07:37.5453536Z includeif.gitdir:/home/runner/work/lab16-sqat/lab16-sqat/.git/worktrees/*.path
+build	Post Run actions/checkout@v7	2026-12-18T03:07:37.5453886Z includeif.gitdir:/github/workspace/.git.path
+build	Post Run actions/checkout@v7	2026-12-18T03:07:37.5454189Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+build	Post Run actions/checkout@v7	2026-12-18T03:07:37.5460527Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/lab16-sqat/lab16-sqat/.git.path
+build	Post Run actions/checkout@v7	2026-12-18T03:07:37.5483826Z /home/runner/work/_temp/git-credentials-649acf32-3ebf-4266-9900-258a0b559255.config
+build	Post Run actions/checkout@v7	2026-12-18T03:07:37.5492128Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/lab16-sqat/lab16-sqat/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-649acf32\-3ebf\-4266\-9900\-258a0b559255\.config
+build	Post Run actions/checkout@v7	2026-12-18T03:07:37.5524997Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/lab16-sqat/lab16-sqat/.git/worktrees/*.path
+build	Post Run actions/checkout@v7	2026-12-18T03:07:37.5546344Z /home/runner/work/_temp/git-credentials-649acf32-3ebf-4266-9900-258a0b559255.config
+build	Post Run actions/checkout@v7	2026-12-18T03:07:37.5553922Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/lab16-sqat/lab16-sqat/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-649acf32\-3ebf\-4266\-9900\-258a0b559255\.config
+build	Post Run actions/checkout@v7	2026-12-18T03:07:37.5583228Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+build	Post Run actions/checkout@v7	2026-12-18T03:07:37.5602318Z /github/runner_temp/git-credentials-649acf32-3ebf-4266-9900-258a0b559255.config
+build	Post Run actions/checkout@v7	2026-12-18T03:07:37.5608830Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-649acf32\-3ebf\-4266\-9900\-258a0b559255\.config
+build	Post Run actions/checkout@v7	2026-12-18T03:07:37.5637497Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+build	Post Run actions/checkout@v7	2026-12-18T03:07:37.5658627Z /github/runner_temp/git-credentials-649acf32-3ebf-4266-9900-258a0b559255.config
+build	Post Run actions/checkout@v7	2026-12-18T03:07:37.5697078Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-649acf32\-3ebf\-4266\-9900\-258a0b559255\.config
+build	Post Run actions/checkout@v7	2026-12-18T03:07:37.5724984Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+build	Post Run actions/checkout@v7	2026-12-18T03:07:37.5962341Z Removing credentials config '/home/runner/work/_temp/git-credentials-649acf32-3ebf-4266-9900-258a0b559255.config'
+build	Complete job	﻿2026-12-18T03:07:37.6102910Z Cleaning up orphan processes
